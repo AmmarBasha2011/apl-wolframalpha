@@ -1,20 +1,20 @@
 {
-  "name": "wolframalpha",
-  "package": "wolframalpha",
-  "version": "1.0.0",
-  "title": "مكتبة wolframalpha — مكتبة wolframalpha للغة APL للغة APL",
-  "description": "مكتبة wolframalpha للغة APL. كلمات عربية للغة APL تلف حزمة wolframalpha.",
-  "entry": "wolframalpha_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "wolframalpha"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "wolframalpha"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-wolframalpha"
+ "name": "wolframalpha",
+ "package": "wolframalpha",
+ "version": "1.0.0",
+ "title": "مكتبة wolframalpha للغة APL",
+ "description": "مكتبة wolframalpha للغة APL. كلمات عربية للغة APL تلف حزمة wolframalpha.",
+ "entry": "wolframalpha_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "wolframalpha"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "wolframalpha"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-wolframalpha"
 }
