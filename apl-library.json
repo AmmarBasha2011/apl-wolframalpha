@@ -3,7 +3,7 @@
  "package": "wolframalpha",
  "version": "1.0.0",
  "title": "مكتبة wolframalpha للغة APL",
- "description": "مكتبة wolframalpha للغة APL. كلمات عربية للغة APL تلف حزمة wolframalpha.",
+ "description": "استعلام Wolfram Alpha عبر واجهتها بأسماء عربية: النتائج والافتراضات.",
  "entry": "wolframalpha_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
